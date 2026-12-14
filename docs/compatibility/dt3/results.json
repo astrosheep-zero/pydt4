@@ -1,0 +1,2724 @@
+{
+  "metadata": {
+    "schema": 1,
+    "run_id": "historical-dt3-core",
+    "started": "2026-11-01T11:39:07.134018+08:00",
+    "database_path": "build/command-validation-historical-dt3-core/Isolated-historical-dt3-core.dtBase2",
+    "timeout_seconds": 5,
+    "transport": "native AEBridge, entitled validation-helper helper",
+    "source_commit": "8c19ac28aa83ca8cb6e4a0f0e975548b6ce20884",
+    "suite_sha256": "0a3b6752c9e8ba96235c80b00de796d7b1cbae5dc6486d466fadcb75e6f8bfe2",
+    "helper_executable": "build/validation-helper.app/Contents/MacOS/validation-helper",
+    "diagnostic_only": null,
+    "macos": "ProductName:\t\tmacOS\nProductVersion:\t\t27.2\nBuildVersion:\t\t26B123",
+    "target": "dt3",
+    "bundle_id": "com.devon-technologies.think3",
+    "application_path": "/Applications/DEVONthink 3.app",
+    "devonthink_version": "3.9.18",
+    "devonthink_build": "3.9.18",
+    "application_pid": 98547,
+    "dictionary_sha256": {
+      "DEVONthink 3.scriptSuite": "93e20c186c8c5f8137934ce9787f520467e86a0c58e46aa3a41bf14d8391f834",
+      "DEVONthink 3.scriptTerminology": "0808a98a625fedfb0c2efeabdc06099cb2e085f84732f402b252bde8d932d92e"
+    },
+    "suite_kind": "core",
+    "dictionary_version": "3.9.18",
+    "source_sha256": {
+      "pydt4/__init__.py": "b04c9dea2ffe43c82ca91d72133204381b721df34cb19e8a6c5d007827184f28",
+      "pydt4/_terminology_data.py": "c76883cc79522379a2a1588b3bbcc49c0c18663b5d4bb537dc63ba828f8fdc11",
+      "pydt4/aevent.py": "55592c580cbefef7f5b2ce1b5d8758c9e5da70446cd947657d9f65d3970fc6e5",
+      "pydt4/models.py": "2d805ea69750f116514f1481047828332283e6358c3357628d4a60511345d76b",
+      "pydt4/objc.py": "fa700fdfe15f922ac42045ad53f24b60c3925d93b918afaca4cffbc0f17fc820",
+      "pydt4/sdef.py": "8bb2bd6db68a44e1f5d3d5a2381fa351c4e292565b8ec821645206ea4b3ef7b5",
+      "tests/live_compatibility.py": "65007c19686dd9334c1baaaf3d8b1ecfa4ade2da21889067a84782248d457dd7",
+      "tests/live_commands.py": "0a3b6752c9e8ba96235c80b00de796d7b1cbae5dc6486d466fadcb75e6f8bfe2",
+      "tests/live_support.py": "aaf076a4291136a9c3ff1a9369e710377693e2ed31689f1a955f053a80dc1f20"
+    },
+    "address_diagnostic": "build/address-diagnostic-historical-address-comparison/results.json",
+    "routing": "existing bundle identifier address; no routing rewrite",
+    "runtime_wrapper_sha256": "d74a34b0ed510bbb597bc93dd2788a3bdb716eea4ee63fe908658dfa6a8efb07",
+    "reproduce": "preserved entitled helper Py_BytesMain build/core-after-address-diagnostic.py dt3",
+    "application_preflight": {
+      "status": "skipped",
+      "reason": "Process sampling requires --sample-process"
+    },
+    "recovered_prior_isolated_databases": [],
+    "initial_window_ids": [
+      10245
+    ],
+    "initial_workspaces": [],
+    "ui_observation": {
+      "accessibility_trusted": false,
+      "screen_capture_allowed": false,
+      "permission_prompt_requested": false
+    },
+    "database_uuid": "65CDFB47-407D-4D2F-90CA-EF033F1E01FC",
+    "database_state_restored": true,
+    "cleanup": "Isolated database closed; on-disk evidence retained.",
+    "finished": "2026-11-01T11:39:08.530786+08:00",
+    "remaining_window_ids": [
+      10245
+    ],
+    "window_state_restored": true,
+    "initial_databases_count": 2,
+    "initial_databases_identity_sha256": "24d3c82b14b8237bbee759d1cd8c8ecd265d53d5ce34fc5dd860314f4af478d7",
+    "remaining_databases_count": 2,
+    "remaining_databases_identity_sha256": "24d3c82b14b8237bbee759d1cd8c8ecd265d53d5ce34fc5dd860314f4af478d7"
+  },
+  "counts": {
+    "passed": 10
+  },
+  "results": [
+    {
+      "command": "createCmd",
+      "test": "seed_record",
+      "reproduce": "scripts/test-live.sh --core --target dt3",
+      "event": "DTpa/cd08",
+      "status": "passed",
+      "events": [
+        {
+          "type": "event",
+          "command": "createCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 156,
+            "sha256": "65c4c24b3f22819782ed71f33ce200fadf79016f4d4eabb6a6fd3304ebbb87c8"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:07.617017+08:00",
+          "result": {
+            "class": "Record",
+            "specifier_hex": "646c6532000000006f626a2000000090000000040000000066726f6d6f626a2000000048000000040000000066726f6d6e756c6c0000000077616e74747970650000000444546b62666f726d656e756d000000044944202073656c64636f6d7000000008000000000000000977616e74747970650000000444547072666f726d656e756d000000044944202073656c64636f6d7000000008000000007ffffffd"
+          },
+          "ok": true,
+          "seconds": 0.001
+        },
+        {
+          "type": "event",
+          "command": "createCmd",
+          "class": "DTpa",
+          "id": "cd08",
+          "direct": {
+            "pnam": "Validation orange",
+            "DTty": "EnumValue(code='txt ')",
+            "DTpl": "Oranges astronomy telescopes galaxies. Astronomy galaxies galaxies. #validationtag",
+            "DTco": "historical-dt3-core",
+            "tags": [
+              "validationtag"
+            ]
+          },
+          "parameters": {
+            "DTin": {
+              "class": "Record",
+              "specifier_hex": "646c6532000000006f626a2000000090000000040000000066726f6d6f626a2000000048000000040000000066726f6d6e756c6c0000000077616e74747970650000000444546b62666f726d656e756d000000044944202073656c64636f6d7000000008000000000000000977616e74747970650000000444547072666f726d656e756d000000044944202073656c64636f6d7000000008000000007ffffffd"
+            }
+          },
+          "started": "2026-11-01T11:39:07.618873+08:00",
+          "result": {
+            "class": "Record",
+            "specifier_hex": "646c6532000000006f626a2000000090000000040000000066726f6d6f626a2000000048000000040000000066726f6d6e756c6c0000000077616e74747970650000000444546b62666f726d656e756d000000044944202073656c64636f6d7000000008000000000000000977616e7474797065000000044454636e666f726d656e756d000000044944202073656c64636f6d70000000080000000000000028"
+          },
+          "ok": true,
+          "seconds": 0.005
+        },
+        {
+          "type": "event",
+          "command": "createCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 228,
+            "sha256": "bc894d7160bf55af9ca10d07ec61aa5c42b64bb74377998fd27f0b8392405d10"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:07.624826+08:00",
+          "result": {
+            "class": "Database",
+            "specifier_hex": "646c6532000000006f626a2000000048000000040000000066726f6d6e756c6c0000000077616e74747970650000000444546b62666f726d656e756d000000044944202073656c64636f6d70000000080000000000000009"
+          },
+          "ok": true,
+          "seconds": 0.001
+        },
+        {
+          "type": "event",
+          "command": "createCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 156,
+            "sha256": "f4ce6d9ddef3c4ad5fb4a2de667c9a1cb09ad2a1dd256b928836248c0e7708aa"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:07.626566+08:00",
+          "result": "65CDFB47-407D-4D2F-90CA-EF033F1E01FC",
+          "ok": true,
+          "seconds": 0.001
+        },
+        {
+          "type": "event",
+          "command": "createCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 156,
+            "sha256": "f4ce6d9ddef3c4ad5fb4a2de667c9a1cb09ad2a1dd256b928836248c0e7708aa"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:07.627541+08:00",
+          "result": "65CDFB47-407D-4D2F-90CA-EF033F1E01FC",
+          "ok": true,
+          "seconds": 0.001
+        },
+        {
+          "type": "event",
+          "command": "createCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 228,
+            "sha256": "fbcd458d91563600f39b4bf6c08f86e3e65199c5b9abd1a0064a4600d6df2c71"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:07.629597+08:00",
+          "result": "Oranges astronomy telescopes galaxies. Astronomy galaxies galaxies. #validationtag",
+          "ok": true,
+          "seconds": 0.001
+        },
+        {
+          "type": "event",
+          "command": "createCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 228,
+            "sha256": "fbcd458d91563600f39b4bf6c08f86e3e65199c5b9abd1a0064a4600d6df2c71"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:07.631236+08:00",
+          "result": "Oranges astronomy telescopes galaxies. Astronomy galaxies galaxies. #validationtag",
+          "ok": true,
+          "seconds": 0.001
+        }
+      ],
+      "assertions": [
+        {
+          "assertion": "Created text belongs to isolated database",
+          "actual": "65CDFB47-407D-4D2F-90CA-EF033F1E01FC",
+          "expected": "65CDFB47-407D-4D2F-90CA-EF033F1E01FC",
+          "ok": true
+        },
+        {
+          "assertion": "Text fixture body persisted",
+          "actual": "Oranges astronomy telescopes galaxies. Astronomy galaxies galaxies. #validationtag",
+          "expected": null,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "command": "createDatabaseCmd",
+      "test": "create_database",
+      "reproduce": "scripts/test-live.sh --core --target dt3",
+      "event": "DTpa/cd20",
+      "status": "passed",
+      "events": [
+        {
+          "type": "event",
+          "command": "createDatabaseCmd",
+          "class": "DTpa",
+          "id": "cd20",
+          "direct": "build/command-validation-historical-dt3-core/Isolated-historical-dt3-core.dtBase2",
+          "parameters": {},
+          "started": "2026-11-01T11:39:07.218462+08:00",
+          "result": {
+            "class": "Database",
+            "specifier_hex": "646c6532000000006f626a2000000048000000040000000066726f6d6e756c6c0000000077616e74747970650000000444546b62666f726d656e756d000000044944202073656c64636f6d70000000080000000000000008"
+          },
+          "ok": true,
+          "seconds": 0.11
+        },
+        {
+          "type": "event",
+          "command": "createDatabaseCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 156,
+            "sha256": "eb65e93ce5f586fe9b5befdd5fb827638e1969f75b21e117b6d72ec13c2daa8d"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:07.328816+08:00",
+          "result": "65CDFB47-407D-4D2F-90CA-EF033F1E01FC",
+          "ok": true,
+          "seconds": 0.025
+        },
+        {
+          "type": "event",
+          "command": "createDatabaseCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 156,
+            "sha256": "8b38e2e6e1521aa0731749a85654daf05a76fb0c20c310c8c9f547a8be62d814"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:07.356279+08:00",
+          "result": "build/command-validation-historical-dt3-core/Isolated-historical-dt3-core.dtBase2",
+          "ok": true,
+          "seconds": 0.004
+        },
+        {
+          "type": "event",
+          "command": "createDatabaseCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 156,
+            "sha256": "eb65e93ce5f586fe9b5befdd5fb827638e1969f75b21e117b6d72ec13c2daa8d"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:07.362614+08:00",
+          "result": "65CDFB47-407D-4D2F-90CA-EF033F1E01FC",
+          "ok": true,
+          "seconds": 0.001
+        },
+        {
+          "type": "event",
+          "command": "createDatabaseCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 156,
+            "sha256": "eb65e93ce5f586fe9b5befdd5fb827638e1969f75b21e117b6d72ec13c2daa8d"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:07.363759+08:00",
+          "result": "65CDFB47-407D-4D2F-90CA-EF033F1E01FC",
+          "ok": true,
+          "seconds": 0.001
+        }
+      ],
+      "assertions": [
+        {
+          "assertion": "Database path is new",
+          "actual": "build/command-validation-historical-dt3-core/Isolated-historical-dt3-core.dtBase2",
+          "expected": null,
+          "ok": true
+        },
+        {
+          "assertion": "Create returns a usable Database, not a missing-value descriptor",
+          "actual": {
+            "class": "Database",
+            "specifier_hex": "646c6532000000006f626a2000000048000000040000000066726f6d6e756c6c0000000077616e74747970650000000444546b62666f726d656e756d000000044944202073656c64636f6d70000000080000000000000008"
+          },
+          "expected": "Database",
+          "ok": true
+        },
+        {
+          "assertion": "Created exactly the isolated worktree database",
+          "actual": "build/command-validation-historical-dt3-core/Isolated-historical-dt3-core.dtBase2",
+          "expected": "build/command-validation-historical-dt3-core/Isolated-historical-dt3-core.dtBase2",
+          "ok": true
+        },
+        {
+          "assertion": "Created database has UUID",
+          "actual": "65CDFB47-407D-4D2F-90CA-EF033F1E01FC",
+          "expected": null,
+          "ok": true
+        },
+        {
+          "assertion": "Database bundle exists on disk",
+          "actual": "build/command-validation-historical-dt3-core/Isolated-historical-dt3-core.dtBase2",
+          "expected": null,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "command": "exportCmd",
+      "test": "test_core_export",
+      "reproduce": "scripts/test-live.sh --core --target dt3",
+      "event": "DTpa/cd04",
+      "status": "passed",
+      "events": [
+        {
+          "type": "event",
+          "command": "exportCmd",
+          "class": "DTpa",
+          "id": "cd04",
+          "direct": null,
+          "parameters": {
+            "DTrc": {
+              "class": "Record",
+              "specifier_hex": "646c6532000000006f626a2000000090000000040000000066726f6d6f626a2000000048000000040000000066726f6d6e756c6c0000000077616e74747970650000000444546b62666f726d656e756d000000044944202073656c64636f6d7000000008000000000000000977616e7474797065000000044454636e666f726d656e756d000000044944202073656c64636f6d70000000080000000000000028"
+            },
+            "DTto": "build/command-validation-historical-dt3-core/core-export"
+          },
+          "started": "2026-11-01T11:39:07.797881+08:00",
+          "result": "build/command-validation-historical-dt3-core/core-export/Core updated name.txt",
+          "ok": true,
+          "seconds": 0.011
+        },
+        {
+          "type": "event",
+          "command": "exportCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 228,
+            "sha256": "fbcd458d91563600f39b4bf6c08f86e3e65199c5b9abd1a0064a4600d6df2c71"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:07.810018+08:00",
+          "result": "Core updated body historical-dt3-core",
+          "ok": true,
+          "seconds": 0.001
+        }
+      ],
+      "assertions": [
+        {
+          "assertion": "Export path stays inside isolated destination",
+          "actual": "build/command-validation-historical-dt3-core/core-export/Core updated name.txt",
+          "expected": null,
+          "ok": true
+        },
+        {
+          "assertion": "Exported file matches updated body exactly",
+          "actual": "Core updated body historical-dt3-core",
+          "expected": "Core updated body historical-dt3-core",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "command": "getRecordWithUUIDCmd",
+      "test": "test_properties_and_update",
+      "reproduce": "scripts/test-live.sh --core --target dt3",
+      "event": "DTpa/cd86",
+      "status": "passed",
+      "events": [
+        {
+          "type": "event",
+          "command": "getRecordWithUUIDCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 228,
+            "sha256": "fb6f626fbeaa6bf4bc9ab4ec45f76921e0e917130d8a3b7acaa68c46ef39b789"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:07.669217+08:00",
+          "result": "248B0E8D-9C8F-4DEB-8FC2-0526DA6DFC87",
+          "ok": true,
+          "seconds": 0.001
+        },
+        {
+          "type": "event",
+          "command": "getRecordWithUUIDCmd",
+          "class": "DTpa",
+          "id": "cd86",
+          "direct": "248B0E8D-9C8F-4DEB-8FC2-0526DA6DFC87",
+          "parameters": {
+            "DTin": {
+              "class": "Database",
+              "specifier_hex": "646c6532000000006f626a2000000048000000040000000066726f6d6e756c6c0000000077616e74747970650000000444546b62666f726d656e756d000000044944202073656c64636f6d70000000080000000000000009"
+            }
+          },
+          "started": "2026-11-01T11:39:07.670225+08:00",
+          "result": {
+            "class": "Record",
+            "specifier_hex": "646c6532000000006f626a2000000090000000040000000066726f6d6f626a2000000048000000040000000066726f6d6e756c6c0000000077616e74747970650000000444546b62666f726d656e756d000000044944202073656c64636f6d7000000008000000000000000977616e7474797065000000044454636e666f726d656e756d000000044944202073656c64636f6d70000000080000000000000028"
+          },
+          "ok": true,
+          "seconds": 0.001
+        },
+        {
+          "type": "event",
+          "command": "getRecordWithUUIDCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 228,
+            "sha256": "fb6f626fbeaa6bf4bc9ab4ec45f76921e0e917130d8a3b7acaa68c46ef39b789"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:07.671774+08:00",
+          "result": "248B0E8D-9C8F-4DEB-8FC2-0526DA6DFC87",
+          "ok": true,
+          "seconds": 0.001
+        },
+        {
+          "type": "event",
+          "command": "getRecordWithUUIDCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 228,
+            "sha256": "fb6f626fbeaa6bf4bc9ab4ec45f76921e0e917130d8a3b7acaa68c46ef39b789"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:07.673101+08:00",
+          "result": "248B0E8D-9C8F-4DEB-8FC2-0526DA6DFC87",
+          "ok": true,
+          "seconds": 0.001
+        },
+        {
+          "type": "event",
+          "command": "getRecordWithUUIDCmd",
+          "class": "core",
+          "id": "setd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 228,
+            "sha256": "4275c0449430cba68171ea7907bcf1dc4b8ce1ffa784ba0b699b9b7b41968f5d"
+          },
+          "parameters": {
+            "data": "Core updated name"
+          },
+          "started": "2026-11-01T11:39:07.674383+08:00",
+          "result": null,
+          "ok": true,
+          "seconds": 0.001
+        },
+        {
+          "type": "event",
+          "command": "getRecordWithUUIDCmd",
+          "class": "core",
+          "id": "setd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 228,
+            "sha256": "b825099af8218bf2791f8ffe1a746d40d6d47fdced75b7e743fc1cde5389eb90"
+          },
+          "parameters": {
+            "data": "Core comment historical-dt3-core"
+          },
+          "started": "2026-11-01T11:39:07.676181+08:00",
+          "result": null,
+          "ok": true,
+          "seconds": 0.0
+        },
+        {
+          "type": "event",
+          "command": "getRecordWithUUIDCmd",
+          "class": "core",
+          "id": "setd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 228,
+            "sha256": "fbcd458d91563600f39b4bf6c08f86e3e65199c5b9abd1a0064a4600d6df2c71"
+          },
+          "parameters": {
+            "data": "Core updated body historical-dt3-core"
+          },
+          "started": "2026-11-01T11:39:07.677133+08:00",
+          "result": null,
+          "ok": true,
+          "seconds": 0.027
+        },
+        {
+          "type": "event",
+          "command": "getRecordWithUUIDCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 228,
+            "sha256": "4275c0449430cba68171ea7907bcf1dc4b8ce1ffa784ba0b699b9b7b41968f5d"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:07.704898+08:00",
+          "result": "Core updated name",
+          "ok": true,
+          "seconds": 0.02
+        },
+        {
+          "type": "event",
+          "command": "getRecordWithUUIDCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 228,
+            "sha256": "b825099af8218bf2791f8ffe1a746d40d6d47fdced75b7e743fc1cde5389eb90"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:07.725672+08:00",
+          "result": "Core comment historical-dt3-core",
+          "ok": true,
+          "seconds": 0.001
+        },
+        {
+          "type": "event",
+          "command": "getRecordWithUUIDCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 228,
+            "sha256": "fbcd458d91563600f39b4bf6c08f86e3e65199c5b9abd1a0064a4600d6df2c71"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:07.727359+08:00",
+          "result": "Core updated body historical-dt3-core",
+          "ok": true,
+          "seconds": 0.001
+        },
+        {
+          "type": "event",
+          "command": "getRecordWithUUIDCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 224,
+            "sha256": "23e410c3643daaad690033ff46e0495d7115b46f90a97b3d935e84911cb04b9d"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:07.729831+08:00",
+          "result": [
+            "85618112-9ED6-4593-AFDC-CE2496F63342",
+            "EAD04256-227E-463A-B471-9D9623AA513B",
+            "468C54C7-4966-495F-9DA1-421F63BD6DA3",
+            "B99EA102-3F08-483C-890B-517C8620F32F",
+            "9ED9DE17-6814-4FA7-9DC0-A885690F4E1E",
+            "7968A8DC-50F2-4F28-99C3-FFEF7BFE40F4",
+            "248B0E8D-9C8F-4DEB-8FC2-0526DA6DFC87",
+            "4C1FAB4C-C37A-471E-93E3-481017B04362"
+          ],
+          "ok": true,
+          "seconds": 0.002
+        },
+        {
+          "type": "event",
+          "command": "getRecordWithUUIDCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 224,
+            "sha256": "08bcd86a0f0386f88d9f53acb196296b09cc24311fb24943291f68b0858ad060"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:07.732576+08:00",
+          "result": [
+            "Trash",
+            "Inbox",
+            "Tags",
+            "Duplicates",
+            "All PDF Documents",
+            "All Images",
+            "Core updated name",
+            "Core search group"
+          ],
+          "ok": true,
+          "seconds": 0.002
+        },
+        {
+          "type": "event",
+          "command": "getRecordWithUUIDCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 224,
+            "sha256": "49f252d4199ff7f93817617b7b4c0d10367d6c73add07778660ef6c5d4649ad2"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:07.735034+08:00",
+          "result": [
+            "EnumValue(code='DTgr')",
+            "EnumValue(code='DTgr')",
+            "EnumValue(code='DTgr')",
+            "EnumValue(code='DTsg')",
+            "EnumValue(code='DTsg')",
+            "EnumValue(code='DTsg')",
+            "EnumValue(code='txt ')",
+            "EnumValue(code='DTgr')"
+          ],
+          "ok": true,
+          "seconds": 0.005
+        },
+        {
+          "type": "event",
+          "command": "getRecordWithUUIDCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 228,
+            "sha256": "fb6f626fbeaa6bf4bc9ab4ec45f76921e0e917130d8a3b7acaa68c46ef39b789"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:07.741136+08:00",
+          "result": "248B0E8D-9C8F-4DEB-8FC2-0526DA6DFC87",
+          "ok": true,
+          "seconds": 0.001
+        },
+        {
+          "type": "event",
+          "command": "getRecordWithUUIDCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 228,
+            "sha256": "fb6f626fbeaa6bf4bc9ab4ec45f76921e0e917130d8a3b7acaa68c46ef39b789"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:07.742566+08:00",
+          "result": "248B0E8D-9C8F-4DEB-8FC2-0526DA6DFC87",
+          "ok": true,
+          "seconds": 0.001
+        },
+        {
+          "type": "event",
+          "command": "getRecordWithUUIDCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 228,
+            "sha256": "fb6f626fbeaa6bf4bc9ab4ec45f76921e0e917130d8a3b7acaa68c46ef39b789"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:07.743723+08:00",
+          "result": "248B0E8D-9C8F-4DEB-8FC2-0526DA6DFC87",
+          "ok": true,
+          "seconds": 0.001
+        },
+        {
+          "type": "event",
+          "command": "getRecordWithUUIDCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 228,
+            "sha256": "fb6f626fbeaa6bf4bc9ab4ec45f76921e0e917130d8a3b7acaa68c46ef39b789"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:07.744779+08:00",
+          "result": "248B0E8D-9C8F-4DEB-8FC2-0526DA6DFC87",
+          "ok": true,
+          "seconds": 0.001
+        },
+        {
+          "type": "event",
+          "command": "getRecordWithUUIDCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 228,
+            "sha256": "fb6f626fbeaa6bf4bc9ab4ec45f76921e0e917130d8a3b7acaa68c46ef39b789"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:07.745780+08:00",
+          "result": "248B0E8D-9C8F-4DEB-8FC2-0526DA6DFC87",
+          "ok": true,
+          "seconds": 0.001
+        },
+        {
+          "type": "event",
+          "command": "getRecordWithUUIDCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 228,
+            "sha256": "fb6f626fbeaa6bf4bc9ab4ec45f76921e0e917130d8a3b7acaa68c46ef39b789"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:07.747044+08:00",
+          "result": "248B0E8D-9C8F-4DEB-8FC2-0526DA6DFC87",
+          "ok": true,
+          "seconds": 0.001
+        },
+        {
+          "type": "event",
+          "command": "getRecordWithUUIDCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 228,
+            "sha256": "fb6f626fbeaa6bf4bc9ab4ec45f76921e0e917130d8a3b7acaa68c46ef39b789"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:07.748231+08:00",
+          "result": "248B0E8D-9C8F-4DEB-8FC2-0526DA6DFC87",
+          "ok": true,
+          "seconds": 0.001
+        },
+        {
+          "type": "event",
+          "command": "getRecordWithUUIDCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 228,
+            "sha256": "fb6f626fbeaa6bf4bc9ab4ec45f76921e0e917130d8a3b7acaa68c46ef39b789"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:07.749692+08:00",
+          "result": "248B0E8D-9C8F-4DEB-8FC2-0526DA6DFC87",
+          "ok": true,
+          "seconds": 0.001
+        },
+        {
+          "type": "event",
+          "command": "getRecordWithUUIDCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 228,
+            "sha256": "fb6f626fbeaa6bf4bc9ab4ec45f76921e0e917130d8a3b7acaa68c46ef39b789"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:07.751226+08:00",
+          "result": "248B0E8D-9C8F-4DEB-8FC2-0526DA6DFC87",
+          "ok": true,
+          "seconds": 0.002
+        },
+        {
+          "type": "event",
+          "command": "getRecordWithUUIDCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 228,
+            "sha256": "bc894d7160bf55af9ca10d07ec61aa5c42b64bb74377998fd27f0b8392405d10"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:07.753645+08:00",
+          "result": {
+            "class": "Database",
+            "specifier_hex": "646c6532000000006f626a2000000048000000040000000066726f6d6e756c6c0000000077616e74747970650000000444546b62666f726d656e756d000000044944202073656c64636f6d70000000080000000000000009"
+          },
+          "ok": true,
+          "seconds": 0.001
+        },
+        {
+          "type": "event",
+          "command": "getRecordWithUUIDCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 156,
+            "sha256": "f4ce6d9ddef3c4ad5fb4a2de667c9a1cb09ad2a1dd256b928836248c0e7708aa"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:07.754995+08:00",
+          "result": "65CDFB47-407D-4D2F-90CA-EF033F1E01FC",
+          "ok": true,
+          "seconds": 0.001
+        },
+        {
+          "type": "event",
+          "command": "getRecordWithUUIDCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 156,
+            "sha256": "f4ce6d9ddef3c4ad5fb4a2de667c9a1cb09ad2a1dd256b928836248c0e7708aa"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:07.756241+08:00",
+          "result": "65CDFB47-407D-4D2F-90CA-EF033F1E01FC",
+          "ok": true,
+          "seconds": 0.001
+        },
+        {
+          "type": "event",
+          "command": "getRecordWithUUIDCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 156,
+            "sha256": "65c4c24b3f22819782ed71f33ce200fadf79016f4d4eabb6a6fd3304ebbb87c8"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:07.757961+08:00",
+          "result": {
+            "class": "Record",
+            "specifier_hex": "646c6532000000006f626a2000000090000000040000000066726f6d6f626a2000000048000000040000000066726f6d6e756c6c0000000077616e74747970650000000444546b62666f726d656e756d000000044944202073656c64636f6d7000000008000000000000000977616e74747970650000000444547072666f726d656e756d000000044944202073656c64636f6d7000000008000000007ffffffd"
+          },
+          "ok": true,
+          "seconds": 0.001
+        },
+        {
+          "type": "event",
+          "command": "getRecordWithUUIDCmd",
+          "class": "DTpa",
+          "id": "cd08",
+          "direct": {
+            "pnam": "Core smart group",
+            "DTty": "EnumValue(code='DTsg')"
+          },
+          "parameters": {
+            "DTin": {
+              "class": "Record",
+              "specifier_hex": "646c6532000000006f626a2000000090000000040000000066726f6d6f626a2000000048000000040000000066726f6d6e756c6c0000000077616e74747970650000000444546b62666f726d656e756d000000044944202073656c64636f6d7000000008000000000000000977616e74747970650000000444547072666f726d656e756d000000044944202073656c64636f6d7000000008000000007ffffffd"
+            }
+          },
+          "started": "2026-11-01T11:39:07.759076+08:00",
+          "result": {
+            "class": "SmartGroup",
+            "specifier_hex": "646c6532000000006f626a2000000090000000040000000066726f6d6f626a2000000048000000040000000066726f6d6e756c6c0000000077616e74747970650000000444546b62666f726d656e756d000000044944202073656c64636f6d7000000008000000000000000977616e74747970650000000444547367666f726d656e756d000000044944202073656c64636f6d70000000080000000000000071"
+          },
+          "ok": true,
+          "seconds": 0.001
+        },
+        {
+          "type": "event",
+          "command": "getRecordWithUUIDCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 228,
+            "sha256": "07371e3244952287550cee96215d288f37a07bcd8fb303361a5cd7d81dbfc0eb"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:07.760427+08:00",
+          "result": "E2E2FBED-34BD-498B-AA09-2F66A7BDDB1D",
+          "ok": true,
+          "seconds": 0.001
+        },
+        {
+          "type": "event",
+          "command": "getRecordWithUUIDCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 224,
+            "sha256": "3bd220059385c939a552503e3d4113e6de10ad6f6125da1d99a596875a2aa8f3"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:07.761461+08:00",
+          "result": [
+            "B99EA102-3F08-483C-890B-517C8620F32F",
+            "9ED9DE17-6814-4FA7-9DC0-A885690F4E1E",
+            "7968A8DC-50F2-4F28-99C3-FFEF7BFE40F4",
+            "E2E2FBED-34BD-498B-AA09-2F66A7BDDB1D"
+          ],
+          "ok": true,
+          "seconds": 0.001
+        },
+        {
+          "type": "event",
+          "command": "getRecordWithUUIDCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 228,
+            "sha256": "07371e3244952287550cee96215d288f37a07bcd8fb303361a5cd7d81dbfc0eb"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:07.762565+08:00",
+          "result": "E2E2FBED-34BD-498B-AA09-2F66A7BDDB1D",
+          "ok": true,
+          "seconds": 0.001
+        }
+      ],
+      "assertions": [
+        {
+          "assertion": "Lookup returns the original isolated record",
+          "actual": "248B0E8D-9C8F-4DEB-8FC2-0526DA6DFC87",
+          "expected": "248B0E8D-9C8F-4DEB-8FC2-0526DA6DFC87",
+          "ok": true
+        },
+        {
+          "assertion": "Name update persisted",
+          "actual": "Core updated name",
+          "expected": "Core updated name",
+          "ok": true
+        },
+        {
+          "assertion": "Comment update persisted",
+          "actual": "Core comment historical-dt3-core",
+          "expected": "Core comment historical-dt3-core",
+          "ok": true
+        },
+        {
+          "assertion": "Body update persisted",
+          "actual": "Core updated body historical-dt3-core",
+          "expected": "Core updated body historical-dt3-core",
+          "ok": true
+        },
+        {
+          "assertion": "Batched UUID/name/type columns align with updated record",
+          "actual": [
+            {
+              "uuid": "248B0E8D-9C8F-4DEB-8FC2-0526DA6DFC87",
+              "name": "Core updated name",
+              "record_type": "EnumValue(code='txt ')"
+            }
+          ],
+          "expected": [
+            {
+              "uuid": "248B0E8D-9C8F-4DEB-8FC2-0526DA6DFC87",
+              "name": "Core updated name",
+              "record_type": "EnumValue(code='txt ')"
+            }
+          ],
+          "ok": true
+        },
+        {
+          "assertion": "Returned object keeps the selected application bridge",
+          "actual": "65CDFB47-407D-4D2F-90CA-EF033F1E01FC",
+          "expected": "65CDFB47-407D-4D2F-90CA-EF033F1E01FC",
+          "ok": true
+        },
+        {
+          "assertion": "Version-specific smart-group collection finds created group",
+          "actual": "E2E2FBED-34BD-498B-AA09-2F66A7BDDB1D",
+          "expected": null,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "command": "importCmd",
+      "test": "test_core_import",
+      "reproduce": "scripts/test-live.sh --core --target dt3",
+      "event": "DTpa/cd01",
+      "status": "passed",
+      "events": [
+        {
+          "type": "event",
+          "command": "importCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 156,
+            "sha256": "65c4c24b3f22819782ed71f33ce200fadf79016f4d4eabb6a6fd3304ebbb87c8"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:07.765864+08:00",
+          "result": {
+            "class": "Record",
+            "specifier_hex": "646c6532000000006f626a2000000090000000040000000066726f6d6f626a2000000048000000040000000066726f6d6e756c6c0000000077616e74747970650000000444546b62666f726d656e756d000000044944202073656c64636f6d7000000008000000000000000977616e74747970650000000444547072666f726d656e756d000000044944202073656c64636f6d7000000008000000007ffffffd"
+          },
+          "ok": true,
+          "seconds": 0.001
+        },
+        {
+          "type": "event",
+          "command": "importCmd",
+          "class": "DTpa",
+          "id": "cd01",
+          "direct": "build/command-validation-historical-dt3-core/core-import.txt",
+          "parameters": {
+            "DTto": {
+              "class": "Record",
+              "specifier_hex": "646c6532000000006f626a2000000090000000040000000066726f6d6f626a2000000048000000040000000066726f6d6e756c6c0000000077616e74747970650000000444546b62666f726d656e756d000000044944202073656c64636f6d7000000008000000000000000977616e74747970650000000444547072666f726d656e756d000000044944202073656c64636f6d7000000008000000007ffffffd"
+            }
+          },
+          "started": "2026-11-01T11:39:07.767021+08:00",
+          "result": {
+            "class": "Record",
+            "specifier_hex": "646c6532000000006f626a2000000090000000040000000066726f6d6f626a2000000048000000040000000066726f6d6e756c6c0000000077616e74747970650000000444546b62666f726d656e756d000000044944202073656c64636f6d7000000008000000000000000977616e7474797065000000044454636e666f726d656e756d000000044944202073656c64636f6d7000000008000000000000007a"
+          },
+          "ok": true,
+          "seconds": 0.005
+        },
+        {
+          "type": "event",
+          "command": "importCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 228,
+            "sha256": "97023766f5b7ef1d320e79ef4497281503018d5cdc47fae2b5324960165d7cf1"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:07.773057+08:00",
+          "result": {
+            "class": "Database",
+            "specifier_hex": "646c6532000000006f626a2000000048000000040000000066726f6d6e756c6c0000000077616e74747970650000000444546b62666f726d656e756d000000044944202073656c64636f6d70000000080000000000000009"
+          },
+          "ok": true,
+          "seconds": 0.001
+        },
+        {
+          "type": "event",
+          "command": "importCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 156,
+            "sha256": "f4ce6d9ddef3c4ad5fb4a2de667c9a1cb09ad2a1dd256b928836248c0e7708aa"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:07.774909+08:00",
+          "result": "65CDFB47-407D-4D2F-90CA-EF033F1E01FC",
+          "ok": true,
+          "seconds": 0.001
+        },
+        {
+          "type": "event",
+          "command": "importCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 156,
+            "sha256": "f4ce6d9ddef3c4ad5fb4a2de667c9a1cb09ad2a1dd256b928836248c0e7708aa"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:07.776118+08:00",
+          "result": "65CDFB47-407D-4D2F-90CA-EF033F1E01FC",
+          "ok": true,
+          "seconds": 0.0
+        },
+        {
+          "type": "event",
+          "command": "importCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 228,
+            "sha256": "071992e0fcff0c1ce884580e2213db2f578bb82a335370e9ec5ff6981968b905"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:07.777203+08:00",
+          "result": "Core imported bytes historical-dt3-core",
+          "ok": true,
+          "seconds": 0.001
+        },
+        {
+          "type": "event",
+          "command": "importCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 228,
+            "sha256": "f9158505c4132d4d73c500ec41efdbbc97a0ff63b000ec8f42a71cac3ad14dae"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:07.778648+08:00",
+          "result": "EnumValue(code='txt ')",
+          "ok": true,
+          "seconds": 0.001
+        }
+      ],
+      "assertions": [
+        {
+          "assertion": "Result record is in the isolated DB",
+          "actual": "65CDFB47-407D-4D2F-90CA-EF033F1E01FC",
+          "expected": "65CDFB47-407D-4D2F-90CA-EF033F1E01FC",
+          "ok": true
+        },
+        {
+          "assertion": "Import preserves local fixture contents",
+          "actual": "Core imported bytes historical-dt3-core",
+          "expected": "Core imported bytes historical-dt3-core",
+          "ok": true
+        },
+        {
+          "assertion": "Import returns a text record without removed type argument",
+          "actual": "EnumValue(code='txt ')",
+          "expected": "EnumValue(code='txt ')",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "command": "indexCmd",
+      "test": "test_core_index",
+      "reproduce": "scripts/test-live.sh --core --target dt3",
+      "event": "DTpa/cd45",
+      "status": "passed",
+      "events": [
+        {
+          "type": "event",
+          "command": "indexCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 156,
+            "sha256": "65c4c24b3f22819782ed71f33ce200fadf79016f4d4eabb6a6fd3304ebbb87c8"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:07.782153+08:00",
+          "result": {
+            "class": "Record",
+            "specifier_hex": "646c6532000000006f626a2000000090000000040000000066726f6d6f626a2000000048000000040000000066726f6d6e756c6c0000000077616e74747970650000000444546b62666f726d656e756d000000044944202073656c64636f6d7000000008000000000000000977616e74747970650000000444547072666f726d656e756d000000044944202073656c64636f6d7000000008000000007ffffffd"
+          },
+          "ok": true,
+          "seconds": 0.001
+        },
+        {
+          "type": "event",
+          "command": "indexCmd",
+          "class": "DTpa",
+          "id": "cd45",
+          "direct": "build/command-validation-historical-dt3-core/core-index.txt",
+          "parameters": {
+            "DTto": {
+              "class": "Record",
+              "specifier_hex": "646c6532000000006f626a2000000090000000040000000066726f6d6f626a2000000048000000040000000066726f6d6e756c6c0000000077616e74747970650000000444546b62666f726d656e756d000000044944202073656c64636f6d7000000008000000000000000977616e74747970650000000444547072666f726d656e756d000000044944202073656c64636f6d7000000008000000007ffffffd"
+            }
+          },
+          "started": "2026-11-01T11:39:07.783208+08:00",
+          "result": {
+            "class": "Record",
+            "specifier_hex": "646c6532000000006f626a2000000090000000040000000066726f6d6f626a2000000048000000040000000066726f6d6e756c6c0000000077616e74747970650000000444546b62666f726d656e756d000000044944202073656c64636f6d7000000008000000000000000977616e7474797065000000044454636e666f726d656e756d000000044944202073656c64636f6d7000000008000000000000008c"
+          },
+          "ok": true,
+          "seconds": 0.004
+        },
+        {
+          "type": "event",
+          "command": "indexCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 228,
+            "sha256": "f330e936dfd55ce8ce49698f78cdcd8cc961c5e4a681a6c53dcc89b5cf1dac25"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:07.787556+08:00",
+          "result": {
+            "class": "Database",
+            "specifier_hex": "646c6532000000006f626a2000000048000000040000000066726f6d6e756c6c0000000077616e74747970650000000444546b62666f726d656e756d000000044944202073656c64636f6d70000000080000000000000009"
+          },
+          "ok": true,
+          "seconds": 0.001
+        },
+        {
+          "type": "event",
+          "command": "indexCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 156,
+            "sha256": "f4ce6d9ddef3c4ad5fb4a2de667c9a1cb09ad2a1dd256b928836248c0e7708aa"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:07.788889+08:00",
+          "result": "65CDFB47-407D-4D2F-90CA-EF033F1E01FC",
+          "ok": true,
+          "seconds": 0.001
+        },
+        {
+          "type": "event",
+          "command": "indexCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 156,
+            "sha256": "f4ce6d9ddef3c4ad5fb4a2de667c9a1cb09ad2a1dd256b928836248c0e7708aa"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:07.790224+08:00",
+          "result": "65CDFB47-407D-4D2F-90CA-EF033F1E01FC",
+          "ok": true,
+          "seconds": 0.001
+        },
+        {
+          "type": "event",
+          "command": "indexCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 228,
+            "sha256": "d7ae3e4d02281605aa1a79baf59cbc23c2d7c8ffabf6b24eb48843b90d5050a4"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:07.791381+08:00",
+          "result": "build/command-validation-historical-dt3-core/core-index.txt",
+          "ok": true,
+          "seconds": 0.001
+        },
+        {
+          "type": "event",
+          "command": "indexCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 228,
+            "sha256": "e2ae0a08b53d15dc7b9d1ff44e2f6486627e09817187c822d0530a9aaac4149f"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:07.792792+08:00",
+          "result": "Core indexed bytes historical-dt3-core",
+          "ok": true,
+          "seconds": 0.002
+        },
+        {
+          "type": "event",
+          "command": "indexCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 228,
+            "sha256": "4e3b7b95a69028c6e56ca38fd4aadee00861360cac0892d7eff0fa6ee7c7336f"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:07.795385+08:00",
+          "result": true,
+          "ok": true,
+          "seconds": 0.0
+        }
+      ],
+      "assertions": [
+        {
+          "assertion": "Result record is in the isolated DB",
+          "actual": "65CDFB47-407D-4D2F-90CA-EF033F1E01FC",
+          "expected": "65CDFB47-407D-4D2F-90CA-EF033F1E01FC",
+          "ok": true
+        },
+        {
+          "assertion": "Index points only at the isolated local fixture",
+          "actual": "build/command-validation-historical-dt3-core/core-index.txt",
+          "expected": "build/command-validation-historical-dt3-core/core-index.txt",
+          "ok": true
+        },
+        {
+          "assertion": "Index exposes the fixture content",
+          "actual": "Core indexed bytes historical-dt3-core",
+          "expected": "Core indexed bytes historical-dt3-core",
+          "ok": true
+        },
+        {
+          "assertion": "Indexed record reports indexed flag",
+          "actual": null,
+          "expected": null,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "command": "openDatabaseCmd",
+      "test": "test_open_database",
+      "reproduce": "scripts/test-live.sh --core --target dt3",
+      "event": "DTpa/cd21",
+      "status": "passed",
+      "events": [
+        {
+          "type": "event",
+          "command": "openDatabaseCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 156,
+            "sha256": "eb65e93ce5f586fe9b5befdd5fb827638e1969f75b21e117b6d72ec13c2daa8d"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:07.366442+08:00",
+          "result": "65CDFB47-407D-4D2F-90CA-EF033F1E01FC",
+          "ok": true,
+          "seconds": 0.0
+        },
+        {
+          "type": "event",
+          "command": "openDatabaseCmd",
+          "class": "core",
+          "id": "clos",
+          "direct": {
+            "class": "Database",
+            "specifier_hex": "646c6532000000006f626a2000000048000000040000000066726f6d6e756c6c0000000077616e74747970650000000444546b62666f726d656e756d000000044944202073656c64636f6d70000000080000000000000008"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:07.367059+08:00",
+          "result": null,
+          "ok": true,
+          "seconds": 0.143
+        },
+        {
+          "type": "event",
+          "command": "openDatabaseCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 152,
+            "sha256": "ce1b977c529c0ebd5f6e9edd088f5869c87977b15c5b0a5911e9fd84e639b5a3"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:07.510576+08:00",
+          "result": [
+            "C4E6FF69-1FC1-4DC3-BCA2-44FFE8991260",
+            "C93A1BCC-0961-4C2E-B556-47E2E99CF975"
+          ],
+          "ok": true,
+          "seconds": 0.019
+        },
+        {
+          "type": "event",
+          "command": "openDatabaseCmd",
+          "class": "DTpa",
+          "id": "cd21",
+          "direct": "build/command-validation-historical-dt3-core/Isolated-historical-dt3-core.dtBase2",
+          "parameters": {},
+          "started": "2026-11-01T11:39:07.530922+08:00",
+          "result": {
+            "class": "Database",
+            "specifier_hex": "646c6532000000006f626a2000000048000000040000000066726f6d6e756c6c0000000077616e74747970650000000444546b62666f726d656e756d000000044944202073656c64636f6d70000000080000000000000009"
+          },
+          "ok": true,
+          "seconds": 0.08
+        },
+        {
+          "type": "event",
+          "command": "openDatabaseCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 156,
+            "sha256": "f4ce6d9ddef3c4ad5fb4a2de667c9a1cb09ad2a1dd256b928836248c0e7708aa"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:07.612047+08:00",
+          "result": "65CDFB47-407D-4D2F-90CA-EF033F1E01FC",
+          "ok": true,
+          "seconds": 0.001
+        },
+        {
+          "type": "event",
+          "command": "openDatabaseCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 156,
+            "sha256": "d460059ac37d0dd7fa143495387170ace5fa439f38b912734a07d7cd95609a83"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:07.613675+08:00",
+          "result": "build/command-validation-historical-dt3-core/Isolated-historical-dt3-core.dtBase2",
+          "ok": true,
+          "seconds": 0.001
+        }
+      ],
+      "assertions": [
+        {
+          "assertion": "Closed isolated DB before open test",
+          "actual": null,
+          "expected": null,
+          "ok": true
+        },
+        {
+          "assertion": "Reopened database retains exact UUID",
+          "actual": "65CDFB47-407D-4D2F-90CA-EF033F1E01FC",
+          "expected": "65CDFB47-407D-4D2F-90CA-EF033F1E01FC",
+          "ok": true
+        },
+        {
+          "assertion": "Reopened only the isolated path",
+          "actual": "build/command-validation-historical-dt3-core/Isolated-historical-dt3-core.dtBase2",
+          "expected": "build/command-validation-historical-dt3-core/Isolated-historical-dt3-core.dtBase2",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "command": "openTabCmd",
+      "test": "test_core_tab",
+      "reproduce": "scripts/test-live.sh --core --target dt3",
+      "event": "DTpa/cd82",
+      "status": "passed",
+      "events": [
+        {
+          "type": "event",
+          "command": "openTabCmd",
+          "class": "DTpa",
+          "id": "cd82",
+          "direct": null,
+          "parameters": {
+            "DTin": {
+              "class": "ViewerWindow",
+              "specifier_hex": "646c6532000000006f626a2000000048000000040000000066726f6d6e756c6c0000000077616e74747970650000000462727773666f726d656e756d000000044944202073656c64636f6d70000000080000000000002e4f"
+            },
+            "DTrc": {
+              "class": "Record",
+              "specifier_hex": "646c6532000000006f626a2000000090000000040000000066726f6d6f626a2000000048000000040000000066726f6d6e756c6c0000000077616e74747970650000000444546b62666f726d656e756d000000044944202073656c64636f6d7000000008000000000000000977616e7474797065000000044454636e666f726d656e756d000000044944202073656c64636f6d70000000080000000000000028"
+            }
+          },
+          "started": "2026-11-01T11:39:08.238057+08:00",
+          "result": {
+            "class": "ThinkTab",
+            "specifier_hex": "646c6532000000006f626a2000000090000000040000000066726f6d6f626a2000000048000000040000000066726f6d6e756c6c0000000077616e74747970650000000462727773666f726d656e756d000000044944202073656c64636f6d70000000080000000000002e4f77616e74747970650000000474687462666f726d656e756d000000044944202073656c64636f6d70000000080000000000000007"
+          },
+          "ok": true,
+          "seconds": 0.009
+        },
+        {
+          "type": "event",
+          "command": "openTabCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 228,
+            "sha256": "74ec1b1f0eaaf95f2bf88500aaf177736fa82324848e51c1044a48242db82b8c"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:08.248080+08:00",
+          "result": {
+            "class": "Record",
+            "specifier_hex": "646c6532000000006f626a2000000090000000040000000066726f6d6f626a2000000048000000040000000066726f6d6e756c6c0000000077616e74747970650000000444546b62666f726d656e756d000000044944202073656c64636f6d7000000008000000000000000977616e7474797065000000044454636e666f726d656e756d000000044944202073656c64636f6d70000000080000000000000028"
+          },
+          "ok": true,
+          "seconds": 0.001
+        },
+        {
+          "type": "event",
+          "command": "openTabCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 228,
+            "sha256": "11a15dd577b00a265acd51dd7902cf25ee89643d78c35fdbbf417afce715672e"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:08.249610+08:00",
+          "result": {
+            "class": "Database",
+            "specifier_hex": "646c6532000000006f626a2000000048000000040000000066726f6d6e756c6c0000000077616e74747970650000000444546b62666f726d656e756d000000044944202073656c64636f6d70000000080000000000000009"
+          },
+          "ok": true,
+          "seconds": 0.001
+        },
+        {
+          "type": "event",
+          "command": "openTabCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 228,
+            "sha256": "fb6f626fbeaa6bf4bc9ab4ec45f76921e0e917130d8a3b7acaa68c46ef39b789"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:08.250925+08:00",
+          "result": "248B0E8D-9C8F-4DEB-8FC2-0526DA6DFC87",
+          "ok": true,
+          "seconds": 0.001
+        },
+        {
+          "type": "event",
+          "command": "openTabCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 156,
+            "sha256": "f4ce6d9ddef3c4ad5fb4a2de667c9a1cb09ad2a1dd256b928836248c0e7708aa"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:08.252028+08:00",
+          "result": "65CDFB47-407D-4D2F-90CA-EF033F1E01FC",
+          "ok": true,
+          "seconds": 0.009
+        },
+        {
+          "type": "event",
+          "command": "openTabCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 228,
+            "sha256": "1459ddfd891d6b249051eed7eaca405c7b803c10597c298f8f79df19689cb525"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:08.261815+08:00",
+          "result": {
+            "class": "ViewerWindow",
+            "specifier_hex": "646c6532000000006f626a2000000048000000040000000066726f6d6e756c6c0000000077616e74747970650000000462727773666f726d656e756d000000044944202073656c64636f6d70000000080000000000002e4f"
+          },
+          "ok": true,
+          "seconds": 0.001
+        },
+        {
+          "type": "event",
+          "command": "openTabCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 156,
+            "sha256": "2f6f4ed0dfc5498cf5a9b468600c32b4aad73fcbaab7866c487cb585f4884fa5"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:08.263082+08:00",
+          "result": {
+            "class": "Database",
+            "specifier_hex": "646c6532000000006f626a2000000048000000040000000066726f6d6e756c6c0000000077616e74747970650000000444546b62666f726d656e756d000000044944202073656c64636f6d70000000080000000000000009"
+          },
+          "ok": true,
+          "seconds": 0.001
+        },
+        {
+          "type": "event",
+          "command": "openTabCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 156,
+            "sha256": "42dc9d3a483001e60f8e49af18872381f37639b909214fc68d8d6981b77c5809"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:08.264179+08:00",
+          "result": 11855,
+          "ok": true,
+          "seconds": 0.0
+        },
+        {
+          "type": "event",
+          "command": "openTabCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 156,
+            "sha256": "f4ce6d9ddef3c4ad5fb4a2de667c9a1cb09ad2a1dd256b928836248c0e7708aa"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:08.265135+08:00",
+          "result": "65CDFB47-407D-4D2F-90CA-EF033F1E01FC",
+          "ok": true,
+          "seconds": 0.0
+        },
+        {
+          "type": "event",
+          "command": "openTabCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 156,
+            "sha256": "42dc9d3a483001e60f8e49af18872381f37639b909214fc68d8d6981b77c5809"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:08.266268+08:00",
+          "result": 11855,
+          "ok": true,
+          "seconds": 0.0
+        },
+        {
+          "type": "event",
+          "command": "openTabCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 228,
+            "sha256": "fb6f626fbeaa6bf4bc9ab4ec45f76921e0e917130d8a3b7acaa68c46ef39b789"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:08.267499+08:00",
+          "result": "248B0E8D-9C8F-4DEB-8FC2-0526DA6DFC87",
+          "ok": true,
+          "seconds": 0.001
+        },
+        {
+          "type": "event",
+          "command": "openTabCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 156,
+            "sha256": "f4ce6d9ddef3c4ad5fb4a2de667c9a1cb09ad2a1dd256b928836248c0e7708aa"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:08.268624+08:00",
+          "result": "65CDFB47-407D-4D2F-90CA-EF033F1E01FC",
+          "ok": true,
+          "seconds": 0.003
+        },
+        {
+          "type": "event",
+          "command": "openTabCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 156,
+            "sha256": "f4ce6d9ddef3c4ad5fb4a2de667c9a1cb09ad2a1dd256b928836248c0e7708aa"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:08.272687+08:00",
+          "result": "65CDFB47-407D-4D2F-90CA-EF033F1E01FC",
+          "ok": true,
+          "seconds": 0.001
+        }
+      ],
+      "assertions": [
+        {
+          "assertion": "Open tab returns a typed tab",
+          "actual": {
+            "class": "ThinkTab",
+            "specifier_hex": "646c6532000000006f626a2000000090000000040000000066726f6d6f626a2000000048000000040000000066726f6d6e756c6c0000000077616e74747970650000000462727773666f726d656e756d000000044944202073656c64636f6d70000000080000000000002e4f77616e74747970650000000474687462666f726d656e756d000000044944202073656c64636f6d70000000080000000000000007"
+          },
+          "expected": null,
+          "ok": true
+        },
+        {
+          "assertion": "Explicit in_ routes tab to the owned window",
+          "actual": 11855,
+          "expected": 11855,
+          "ok": true
+        },
+        {
+          "assertion": "Tab displays exactly the isolated updated record",
+          "actual": "248B0E8D-9C8F-4DEB-8FC2-0526DA6DFC87",
+          "expected": "248B0E8D-9C8F-4DEB-8FC2-0526DA6DFC87",
+          "ok": true
+        },
+        {
+          "assertion": "Tab retains selected target database",
+          "actual": "65CDFB47-407D-4D2F-90CA-EF033F1E01FC",
+          "expected": "65CDFB47-407D-4D2F-90CA-EF033F1E01FC",
+          "ok": true
+        },
+        {
+          "assertion": "Parent window now exposes the isolated document database",
+          "actual": "65CDFB47-407D-4D2F-90CA-EF033F1E01FC",
+          "expected": "65CDFB47-407D-4D2F-90CA-EF033F1E01FC",
+          "ok": true
+        }
+      ],
+      "observations": [
+        {
+          "owner": {
+            "class": "ThinkTab",
+            "specifier_hex": "646c6532000000006f626a2000000090000000040000000066726f6d6f626a2000000048000000040000000066726f6d6e756c6c0000000077616e74747970650000000462727773666f726d656e756d000000044944202073656c64636f6d70000000080000000000002e4f77616e74747970650000000474687462666f726d656e756d000000044944202073656c64636f6d70000000080000000000000007"
+          },
+          "record": {
+            "class": "Record",
+            "specifier_hex": "646c6532000000006f626a2000000090000000040000000066726f6d6f626a2000000048000000040000000066726f6d6e756c6c0000000077616e74747970650000000444546b62666f726d656e756d000000044944202073656c64636f6d7000000008000000000000000977616e7474797065000000044454636e666f726d656e756d000000044944202073656c64636f6d70000000080000000000000028"
+          },
+          "database": {
+            "class": "Database",
+            "specifier_hex": "646c6532000000006f626a2000000048000000040000000066726f6d6e756c6c0000000077616e74747970650000000444546b62666f726d656e756d000000044944202073656c64636f6d70000000080000000000000009"
+          },
+          "record_uuid": "248B0E8D-9C8F-4DEB-8FC2-0526DA6DFC87",
+          "database_uuid": "65CDFB47-407D-4D2F-90CA-EF033F1E01FC",
+          "window": {
+            "class": "ViewerWindow",
+            "specifier_hex": "646c6532000000006f626a2000000048000000040000000066726f6d6e756c6c0000000077616e74747970650000000462727773666f726d656e756d000000044944202073656c64636f6d70000000080000000000002e4f"
+          },
+          "window_database": {
+            "class": "Database",
+            "specifier_hex": "646c6532000000006f626a2000000048000000040000000066726f6d6e756c6c0000000077616e74747970650000000444546b62666f726d656e756d000000044944202073656c64636f6d70000000080000000000000009"
+          },
+          "window_id": 11855,
+          "window_database_uuid": "65CDFB47-407D-4D2F-90CA-EF033F1E01FC"
+        }
+      ]
+    },
+    {
+      "command": "openWindowCmd",
+      "test": "test_core_windows",
+      "reproduce": "scripts/test-live.sh --core --target dt3",
+      "event": "DTpa/cd75",
+      "status": "passed",
+      "events": [
+        {
+          "type": "event",
+          "command": "openWindowCmd",
+          "class": "DTpa",
+          "id": "cd75",
+          "direct": null,
+          "parameters": {
+            "DTrc": {
+              "class": "Record",
+              "specifier_hex": "646c6532000000006f626a2000000090000000040000000066726f6d6f626a2000000048000000040000000066726f6d6e756c6c0000000077616e74747970650000000444546b62666f726d656e756d000000044944202073656c64636f6d7000000008000000000000000977616e74747970650000000444547072666f726d656e756d000000044944202073656c64636f6d70000000080000000000000032"
+            },
+            "DTfc": true
+          },
+          "started": "2026-11-01T11:39:07.813026+08:00",
+          "result": {
+            "class": "ViewerWindow",
+            "specifier_hex": "646c6532000000006f626a2000000048000000040000000066726f6d6e756c6c0000000077616e74747970650000000462727773666f726d656e756d000000044944202073656c64636f6d70000000080000000000002e4f"
+          },
+          "ok": true,
+          "seconds": 0.091
+        },
+        {
+          "type": "event",
+          "command": "openWindowCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 156,
+            "sha256": "42dc9d3a483001e60f8e49af18872381f37639b909214fc68d8d6981b77c5809"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:07.904781+08:00",
+          "result": 11855,
+          "ok": true,
+          "seconds": 0.057
+        },
+        {
+          "type": "event",
+          "command": "openWindowCmd",
+          "class": "DTpa",
+          "id": "cd75",
+          "direct": null,
+          "parameters": {
+            "DTrc": {
+              "class": "Record",
+              "specifier_hex": "646c6532000000006f626a2000000090000000040000000066726f6d6f626a2000000048000000040000000066726f6d6e756c6c0000000077616e74747970650000000444546b62666f726d656e756d000000044944202073656c64636f6d7000000008000000000000000977616e74747970650000000444547072666f726d656e756d000000044944202073656c64636f6d70000000080000000000000032"
+            },
+            "DTfc": true
+          },
+          "started": "2026-11-01T11:39:07.963127+08:00",
+          "result": {
+            "class": "ViewerWindow",
+            "specifier_hex": "646c6532000000006f626a2000000048000000040000000066726f6d6e756c6c0000000077616e74747970650000000462727773666f726d656e756d000000044944202073656c64636f6d70000000080000000000002e50"
+          },
+          "ok": true,
+          "seconds": 0.089
+        },
+        {
+          "type": "event",
+          "command": "openWindowCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 156,
+            "sha256": "1b39e0a4459faad417b7a70d8f5cf7cd3e91f017c736af8570aea46408a89e42"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:08.053350+08:00",
+          "result": 11856,
+          "ok": true,
+          "seconds": 0.094
+        },
+        {
+          "type": "event",
+          "command": "openWindowCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 228,
+            "sha256": "060601cc29d795266a29a2cc220b34b4eeccba614afac4af190c27ca1016076b"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:08.149654+08:00",
+          "result": "4C1FAB4C-C37A-471E-93E3-481017B04362",
+          "ok": true,
+          "seconds": 0.062
+        },
+        {
+          "type": "event",
+          "command": "openWindowCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 156,
+            "sha256": "f4ce6d9ddef3c4ad5fb4a2de667c9a1cb09ad2a1dd256b928836248c0e7708aa"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:08.212352+08:00",
+          "result": "65CDFB47-407D-4D2F-90CA-EF033F1E01FC",
+          "ok": true,
+          "seconds": 0.001
+        },
+        {
+          "type": "event",
+          "command": "openWindowCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 156,
+            "sha256": "ed43ba12a292f3186cc32a73fa60276709f37bbe0a2f8c96f32f5e6f376a2c26"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:08.214106+08:00",
+          "result": {
+            "class": "Record",
+            "specifier_hex": "646c6532000000006f626a2000000090000000040000000066726f6d6f626a2000000048000000040000000066726f6d6e756c6c0000000077616e74747970650000000444546b62666f726d656e756d000000044944202073656c64636f6d7000000008000000000000000977616e74747970650000000444547072666f726d656e756d000000044944202073656c64636f6d70000000080000000000000032"
+          },
+          "ok": true,
+          "seconds": 0.001
+        },
+        {
+          "type": "event",
+          "command": "openWindowCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 228,
+            "sha256": "9fc54439f58f0082b99bf8cba013454eef8fc8d8d169f28736c0a41fac035018"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:08.215452+08:00",
+          "result": {
+            "class": "Database",
+            "specifier_hex": "646c6532000000006f626a2000000048000000040000000066726f6d6e756c6c0000000077616e74747970650000000444546b62666f726d656e756d000000044944202073656c64636f6d70000000080000000000000009"
+          },
+          "ok": true,
+          "seconds": 0.001
+        },
+        {
+          "type": "event",
+          "command": "openWindowCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 228,
+            "sha256": "060601cc29d795266a29a2cc220b34b4eeccba614afac4af190c27ca1016076b"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:08.216575+08:00",
+          "result": "4C1FAB4C-C37A-471E-93E3-481017B04362",
+          "ok": true,
+          "seconds": 0.001
+        },
+        {
+          "type": "event",
+          "command": "openWindowCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 156,
+            "sha256": "f4ce6d9ddef3c4ad5fb4a2de667c9a1cb09ad2a1dd256b928836248c0e7708aa"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:08.217966+08:00",
+          "result": "65CDFB47-407D-4D2F-90CA-EF033F1E01FC",
+          "ok": true,
+          "seconds": 0.004
+        },
+        {
+          "type": "event",
+          "command": "openWindowCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 156,
+            "sha256": "2f6f4ed0dfc5498cf5a9b468600c32b4aad73fcbaab7866c487cb585f4884fa5"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:08.222516+08:00",
+          "result": null,
+          "ok": true,
+          "seconds": 0.001
+        },
+        {
+          "type": "event",
+          "command": "openWindowCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 156,
+            "sha256": "5c229deb838af02b959ac590c026c855a664cb6c83a8dffcfb3f363d518c1574"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:08.223676+08:00",
+          "result": {
+            "class": "ThinkTab",
+            "specifier_hex": "646c6532000000006f626a2000000090000000040000000066726f6d6f626a2000000048000000040000000066726f6d6e756c6c0000000077616e74747970650000000462727773666f726d656e756d000000044944202073656c64636f6d70000000080000000000002e4f77616e74747970650000000474687462666f726d656e756d000000044944202073656c64636f6d70000000080000000000000007"
+          },
+          "ok": true,
+          "seconds": 0.002
+        },
+        {
+          "type": "event",
+          "command": "openWindowCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 156,
+            "sha256": "a2ff4750d45ca7d2b4863dc5e97e4bdd0b772061ec2e57a6f98758936755b564"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:08.226385+08:00",
+          "result": "EnumValue(code='msng')",
+          "ok": true,
+          "seconds": 0.001
+        },
+        {
+          "type": "event",
+          "command": "openWindowCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 156,
+            "sha256": "0b7daf798fcc44f782bd04bf65cf274b9ae0e4a75e3d93719b9aa7977cec3f04"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:08.227906+08:00",
+          "result": {
+            "class": "Record",
+            "specifier_hex": "646c6532000000006f626a2000000090000000040000000066726f6d6f626a2000000048000000040000000066726f6d6e756c6c0000000077616e74747970650000000444546b62666f726d656e756d000000044944202073656c64636f6d7000000008000000000000000977616e74747970650000000444547072666f726d656e756d000000044944202073656c64636f6d70000000080000000000000032"
+          },
+          "ok": true,
+          "seconds": 0.001
+        },
+        {
+          "type": "event",
+          "command": "openWindowCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 228,
+            "sha256": "9fc54439f58f0082b99bf8cba013454eef8fc8d8d169f28736c0a41fac035018"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:08.229112+08:00",
+          "result": {
+            "class": "Database",
+            "specifier_hex": "646c6532000000006f626a2000000048000000040000000066726f6d6e756c6c0000000077616e74747970650000000444546b62666f726d656e756d000000044944202073656c64636f6d70000000080000000000000009"
+          },
+          "ok": true,
+          "seconds": 0.001
+        },
+        {
+          "type": "event",
+          "command": "openWindowCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 228,
+            "sha256": "060601cc29d795266a29a2cc220b34b4eeccba614afac4af190c27ca1016076b"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:08.230192+08:00",
+          "result": "4C1FAB4C-C37A-471E-93E3-481017B04362",
+          "ok": true,
+          "seconds": 0.0
+        },
+        {
+          "type": "event",
+          "command": "openWindowCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 156,
+            "sha256": "f4ce6d9ddef3c4ad5fb4a2de667c9a1cb09ad2a1dd256b928836248c0e7708aa"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:08.231125+08:00",
+          "result": "65CDFB47-407D-4D2F-90CA-EF033F1E01FC",
+          "ok": true,
+          "seconds": 0.0
+        },
+        {
+          "type": "event",
+          "command": "openWindowCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 156,
+            "sha256": "f9cf27e681ed15591a0e92d759876179e6a08cd0e3dedef26da9553b187cd649"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:08.232100+08:00",
+          "result": null,
+          "ok": true,
+          "seconds": 0.001
+        },
+        {
+          "type": "event",
+          "command": "openWindowCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 156,
+            "sha256": "78c1a22d9017feee0ae75da83b7b61d8993a6c022b5a3abd9887e0ddbe6b9128"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:08.233390+08:00",
+          "result": {
+            "class": "ThinkTab",
+            "specifier_hex": "646c6532000000006f626a2000000090000000040000000066726f6d6f626a2000000048000000040000000066726f6d6e756c6c0000000077616e74747970650000000462727773666f726d656e756d000000044944202073656c64636f6d70000000080000000000002e5077616e74747970650000000474687462666f726d656e756d000000044944202073656c64636f6d70000000080000000000000009"
+          },
+          "ok": true,
+          "seconds": 0.001
+        },
+        {
+          "type": "event",
+          "command": "openWindowCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 156,
+            "sha256": "0a854b8533ec499d3bf43b3cb16e89b9eebf490c85bad2cc9e949a93810c1212"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:08.234616+08:00",
+          "result": "EnumValue(code='msng')",
+          "ok": true,
+          "seconds": 0.001
+        }
+      ],
+      "assertions": [
+        {
+          "assertion": "Window command returns a typed window",
+          "actual": {
+            "class": "ViewerWindow",
+            "specifier_hex": "646c6532000000006f626a2000000048000000040000000066726f6d6e756c6c0000000077616e74747970650000000462727773666f726d656e756d000000044944202073656c64636f6d70000000080000000000002e4f"
+          },
+          "expected": null,
+          "ok": true
+        },
+        {
+          "assertion": "Window is newly owned, never a user window",
+          "actual": 11855,
+          "expected": null,
+          "ok": true
+        },
+        {
+          "assertion": "Window command returns a typed window",
+          "actual": {
+            "class": "ViewerWindow",
+            "specifier_hex": "646c6532000000006f626a2000000048000000040000000066726f6d6e756c6c0000000077616e74747970650000000462727773666f726d656e756d000000044944202073656c64636f6d70000000080000000000002e50"
+          },
+          "expected": null,
+          "ok": true
+        },
+        {
+          "assertion": "Window is newly owned, never a user window",
+          "actual": 11856,
+          "expected": null,
+          "ok": true
+        },
+        {
+          "assertion": "force/enforcement opens a distinct second window",
+          "actual": [
+            11855,
+            11856
+          ],
+          "expected": null,
+          "ok": true
+        },
+        {
+          "assertion": "Group opens an owned main window",
+          "actual": {
+            "class": "ViewerWindow",
+            "specifier_hex": "646c6532000000006f626a2000000048000000040000000066726f6d6e756c6c0000000077616e74747970650000000462727773666f726d656e756d000000044944202073656c64636f6d70000000080000000000002e4f"
+          },
+          "expected": null,
+          "ok": true
+        },
+        {
+          "assertion": "Forced window root references exactly the isolated group/database",
+          "actual": [
+            "4C1FAB4C-C37A-471E-93E3-481017B04362",
+            "65CDFB47-407D-4D2F-90CA-EF033F1E01FC"
+          ],
+          "expected": [
+            "4C1FAB4C-C37A-471E-93E3-481017B04362",
+            "65CDFB47-407D-4D2F-90CA-EF033F1E01FC"
+          ],
+          "ok": true
+        },
+        {
+          "assertion": "Group opens an owned main window",
+          "actual": {
+            "class": "ViewerWindow",
+            "specifier_hex": "646c6532000000006f626a2000000048000000040000000066726f6d6e756c6c0000000077616e74747970650000000462727773666f726d656e756d000000044944202073656c64636f6d70000000080000000000002e50"
+          },
+          "expected": null,
+          "ok": true
+        },
+        {
+          "assertion": "Forced window root references exactly the isolated group/database",
+          "actual": [
+            "4C1FAB4C-C37A-471E-93E3-481017B04362",
+            "65CDFB47-407D-4D2F-90CA-EF033F1E01FC"
+          ],
+          "expected": [
+            "4C1FAB4C-C37A-471E-93E3-481017B04362",
+            "65CDFB47-407D-4D2F-90CA-EF033F1E01FC"
+          ],
+          "ok": true
+        }
+      ],
+      "observations": [
+        {
+          "owner": {
+            "class": "ViewerWindow",
+            "specifier_hex": "646c6532000000006f626a2000000048000000040000000066726f6d6e756c6c0000000077616e74747970650000000462727773666f726d656e756d000000044944202073656c64636f6d70000000080000000000002e4f"
+          },
+          "record": {
+            "class": "Record",
+            "specifier_hex": "646c6532000000006f626a2000000090000000040000000066726f6d6f626a2000000048000000040000000066726f6d6e756c6c0000000077616e74747970650000000444546b62666f726d656e756d000000044944202073656c64636f6d7000000008000000000000000977616e74747970650000000444547072666f726d656e756d000000044944202073656c64636f6d70000000080000000000000032"
+          },
+          "database": {
+            "class": "Database",
+            "specifier_hex": "646c6532000000006f626a2000000048000000040000000066726f6d6e756c6c0000000077616e74747970650000000444546b62666f726d656e756d000000044944202073656c64636f6d70000000080000000000000009"
+          },
+          "record_uuid": "4C1FAB4C-C37A-471E-93E3-481017B04362",
+          "database_uuid": "65CDFB47-407D-4D2F-90CA-EF033F1E01FC",
+          "window_database": null,
+          "current_tab": {
+            "class": "ThinkTab",
+            "specifier_hex": "646c6532000000006f626a2000000090000000040000000066726f6d6f626a2000000048000000040000000066726f6d6e756c6c0000000077616e74747970650000000462727773666f726d656e756d000000044944202073656c64636f6d70000000080000000000002e4f77616e74747970650000000474687462666f726d656e756d000000044944202073656c64636f6d70000000080000000000000007"
+          },
+          "content_record": "EnumValue(code='msng')"
+        },
+        {
+          "owner": {
+            "class": "ViewerWindow",
+            "specifier_hex": "646c6532000000006f626a2000000048000000040000000066726f6d6e756c6c0000000077616e74747970650000000462727773666f726d656e756d000000044944202073656c64636f6d70000000080000000000002e50"
+          },
+          "record": {
+            "class": "Record",
+            "specifier_hex": "646c6532000000006f626a2000000090000000040000000066726f6d6f626a2000000048000000040000000066726f6d6e756c6c0000000077616e74747970650000000444546b62666f726d656e756d000000044944202073656c64636f6d7000000008000000000000000977616e74747970650000000444547072666f726d656e756d000000044944202073656c64636f6d70000000080000000000000032"
+          },
+          "database": {
+            "class": "Database",
+            "specifier_hex": "646c6532000000006f626a2000000048000000040000000066726f6d6e756c6c0000000077616e74747970650000000444546b62666f726d656e756d000000044944202073656c64636f6d70000000080000000000000009"
+          },
+          "record_uuid": "4C1FAB4C-C37A-471E-93E3-481017B04362",
+          "database_uuid": "65CDFB47-407D-4D2F-90CA-EF033F1E01FC",
+          "window_database": null,
+          "current_tab": {
+            "class": "ThinkTab",
+            "specifier_hex": "646c6532000000006f626a2000000090000000040000000066726f6d6f626a2000000048000000040000000066726f6d6e756c6c0000000077616e74747970650000000462727773666f726d656e756d000000044944202073656c64636f6d70000000080000000000002e5077616e74747970650000000474687462666f726d656e756d000000044944202073656c64636f6d70000000080000000000000009"
+          },
+          "content_record": "EnumValue(code='msng')"
+        }
+      ]
+    },
+    {
+      "command": "searchCmd",
+      "test": "test_scoped_search",
+      "reproduce": "scripts/test-live.sh --core --target dt3",
+      "event": "DTpa/cd15",
+      "status": "passed",
+      "events": [
+        {
+          "type": "event",
+          "command": "searchCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 156,
+            "sha256": "65c4c24b3f22819782ed71f33ce200fadf79016f4d4eabb6a6fd3304ebbb87c8"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:07.634486+08:00",
+          "result": {
+            "class": "Record",
+            "specifier_hex": "646c6532000000006f626a2000000090000000040000000066726f6d6f626a2000000048000000040000000066726f6d6e756c6c0000000077616e74747970650000000444546b62666f726d656e756d000000044944202073656c64636f6d7000000008000000000000000977616e74747970650000000444547072666f726d656e756d000000044944202073656c64636f6d7000000008000000007ffffffd"
+          },
+          "ok": true,
+          "seconds": 0.001
+        },
+        {
+          "type": "event",
+          "command": "searchCmd",
+          "class": "DTpa",
+          "id": "cd08",
+          "direct": {
+            "pnam": "Core search group",
+            "DTty": "EnumValue(code='DTgr')",
+            "DTpl": ""
+          },
+          "parameters": {
+            "DTin": {
+              "class": "Record",
+              "specifier_hex": "646c6532000000006f626a2000000090000000040000000066726f6d6f626a2000000048000000040000000066726f6d6e756c6c0000000077616e74747970650000000444546b62666f726d656e756d000000044944202073656c64636f6d7000000008000000000000000977616e74747970650000000444547072666f726d656e756d000000044944202073656c64636f6d7000000008000000007ffffffd"
+            }
+          },
+          "started": "2026-11-01T11:39:07.636390+08:00",
+          "result": {
+            "class": "Record",
+            "specifier_hex": "646c6532000000006f626a2000000090000000040000000066726f6d6f626a2000000048000000040000000066726f6d6e756c6c0000000077616e74747970650000000444546b62666f726d656e756d000000044944202073656c64636f6d7000000008000000000000000977616e74747970650000000444547072666f726d656e756d000000044944202073656c64636f6d70000000080000000000000032"
+          },
+          "ok": true,
+          "seconds": 0.001
+        },
+        {
+          "type": "event",
+          "command": "searchCmd",
+          "class": "DTpa",
+          "id": "cd08",
+          "direct": {
+            "pnam": "Nested",
+            "DTty": "EnumValue(code='DTgr')"
+          },
+          "parameters": {
+            "DTin": {
+              "class": "Record",
+              "specifier_hex": "646c6532000000006f626a2000000090000000040000000066726f6d6f626a2000000048000000040000000066726f6d6e756c6c0000000077616e74747970650000000444546b62666f726d656e756d000000044944202073656c64636f6d7000000008000000000000000977616e74747970650000000444547072666f726d656e756d000000044944202073656c64636f6d70000000080000000000000032"
+            }
+          },
+          "started": "2026-11-01T11:39:07.638110+08:00",
+          "result": {
+            "class": "Record",
+            "specifier_hex": "646c6532000000006f626a2000000090000000040000000066726f6d6f626a2000000048000000040000000066726f6d6e756c6c0000000077616e74747970650000000444546b62666f726d656e756d000000044944202073656c64636f6d7000000008000000000000000977616e74747970650000000444547072666f726d656e756d000000044944202073656c64636f6d70000000080000000000000035"
+          },
+          "ok": true,
+          "seconds": 0.001
+        },
+        {
+          "type": "event",
+          "command": "searchCmd",
+          "class": "DTpa",
+          "id": "cd08",
+          "direct": {
+            "pnam": "Direct",
+            "DTty": "EnumValue(code='txt ')",
+            "DTpl": "compatneedle919cc275"
+          },
+          "parameters": {
+            "DTin": {
+              "class": "Record",
+              "specifier_hex": "646c6532000000006f626a2000000090000000040000000066726f6d6f626a2000000048000000040000000066726f6d6e756c6c0000000077616e74747970650000000444546b62666f726d656e756d000000044944202073656c64636f6d7000000008000000000000000977616e74747970650000000444547072666f726d656e756d000000044944202073656c64636f6d70000000080000000000000032"
+            }
+          },
+          "started": "2026-11-01T11:39:07.639567+08:00",
+          "result": {
+            "class": "Record",
+            "specifier_hex": "646c6532000000006f626a2000000090000000040000000066726f6d6f626a2000000048000000040000000066726f6d6e756c6c0000000077616e74747970650000000444546b62666f726d656e756d000000044944202073656c64636f6d7000000008000000000000000977616e7474797065000000044454636e666f726d656e756d000000044944202073656c64636f6d7000000008000000000000003b"
+          },
+          "ok": true,
+          "seconds": 0.002
+        },
+        {
+          "type": "event",
+          "command": "searchCmd",
+          "class": "DTpa",
+          "id": "cd08",
+          "direct": {
+            "pnam": "Nested hit",
+            "DTty": "EnumValue(code='txt ')",
+            "DTpl": "compatneedle919cc275"
+          },
+          "parameters": {
+            "DTin": {
+              "class": "Record",
+              "specifier_hex": "646c6532000000006f626a2000000090000000040000000066726f6d6f626a2000000048000000040000000066726f6d6e756c6c0000000077616e74747970650000000444546b62666f726d656e756d000000044944202073656c64636f6d7000000008000000000000000977616e74747970650000000444547072666f726d656e756d000000044944202073656c64636f6d70000000080000000000000035"
+            }
+          },
+          "started": "2026-11-01T11:39:07.641943+08:00",
+          "result": {
+            "class": "Record",
+            "specifier_hex": "646c6532000000006f626a2000000090000000040000000066726f6d6f626a2000000048000000040000000066726f6d6e756c6c0000000077616e74747970650000000444546b62666f726d656e756d000000044944202073656c64636f6d7000000008000000000000000977616e7474797065000000044454636e666f726d656e756d000000044944202073656c64636f6d70000000080000000000000042"
+          },
+          "ok": true,
+          "seconds": 0.002
+        },
+        {
+          "type": "event",
+          "command": "searchCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 228,
+            "sha256": "73d9abf9d39cfd0977c714a5d99268f3e64567b215193782399080e9091a756a"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:07.644079+08:00",
+          "result": "ACE590B7-4513-4857-9FE9-6556C5D9FE12",
+          "ok": true,
+          "seconds": 0.001
+        },
+        {
+          "type": "event",
+          "command": "searchCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 228,
+            "sha256": "5392c80aae75e238d1c4ddbc4b19905dfd37e4626834c0738af7f13f1ba23a76"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:07.645248+08:00",
+          "result": "D6BE524E-C5E5-4AF8-9E71-B6FDEA236CE2",
+          "ok": true,
+          "seconds": 0.001
+        },
+        {
+          "type": "event",
+          "command": "searchCmd",
+          "class": "DTpa",
+          "id": "cd15",
+          "direct": "compatneedle919cc275",
+          "parameters": {
+            "DTin": {
+              "class": "Record",
+              "specifier_hex": "646c6532000000006f626a2000000090000000040000000066726f6d6f626a2000000048000000040000000066726f6d6e756c6c0000000077616e74747970650000000444546b62666f726d656e756d000000044944202073656c64636f6d7000000008000000000000000977616e74747970650000000444547072666f726d656e756d000000044944202073656c64636f6d70000000080000000000000032"
+            },
+            "DTcp": "EnumValue(code='noca')",
+            "DTqx": false
+          },
+          "started": "2026-11-01T11:39:07.647126+08:00",
+          "result": [
+            {
+              "class": "Record",
+              "specifier_hex": "646c6532000000006f626a2000000090000000040000000066726f6d6f626a2000000048000000040000000066726f6d6e756c6c0000000077616e74747970650000000444546b62666f726d656e756d000000044944202073656c64636f6d7000000008000000000000000977616e7474797065000000044454636e666f726d656e756d000000044944202073656c64636f6d70000000080000000000000042"
+            },
+            {
+              "class": "Record",
+              "specifier_hex": "646c6532000000006f626a2000000090000000040000000066726f6d6f626a2000000048000000040000000066726f6d6e756c6c0000000077616e74747970650000000444546b62666f726d656e756d000000044944202073656c64636f6d7000000008000000000000000977616e7474797065000000044454636e666f726d656e756d000000044944202073656c64636f6d7000000008000000000000003b"
+            }
+          ],
+          "ok": true,
+          "seconds": 0.003
+        },
+        {
+          "type": "event",
+          "command": "searchCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 228,
+            "sha256": "5392c80aae75e238d1c4ddbc4b19905dfd37e4626834c0738af7f13f1ba23a76"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:07.650660+08:00",
+          "result": "D6BE524E-C5E5-4AF8-9E71-B6FDEA236CE2",
+          "ok": true,
+          "seconds": 0.001
+        },
+        {
+          "type": "event",
+          "command": "searchCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 228,
+            "sha256": "73d9abf9d39cfd0977c714a5d99268f3e64567b215193782399080e9091a756a"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:07.651709+08:00",
+          "result": "ACE590B7-4513-4857-9FE9-6556C5D9FE12",
+          "ok": true,
+          "seconds": 0.001
+        },
+        {
+          "type": "event",
+          "command": "searchCmd",
+          "class": "DTpa",
+          "id": "cd15",
+          "direct": "compatneedle919cc275",
+          "parameters": {
+            "DTin": {
+              "class": "Record",
+              "specifier_hex": "646c6532000000006f626a2000000090000000040000000066726f6d6f626a2000000048000000040000000066726f6d6e756c6c0000000077616e74747970650000000444546b62666f726d656e756d000000044944202073656c64636f6d7000000008000000000000000977616e74747970650000000444547072666f726d656e756d000000044944202073656c64636f6d70000000080000000000000032"
+            },
+            "DTqx": true
+          },
+          "started": "2026-11-01T11:39:07.653820+08:00",
+          "result": [
+            {
+              "class": "Record",
+              "specifier_hex": "646c6532000000006f626a2000000090000000040000000066726f6d6f626a2000000048000000040000000066726f6d6e756c6c0000000077616e74747970650000000444546b62666f726d656e756d000000044944202073656c64636f6d7000000008000000000000000977616e7474797065000000044454636e666f726d656e756d000000044944202073656c64636f6d7000000008000000000000003b"
+            }
+          ],
+          "ok": true,
+          "seconds": 0.001
+        },
+        {
+          "type": "event",
+          "command": "searchCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 228,
+            "sha256": "73d9abf9d39cfd0977c714a5d99268f3e64567b215193782399080e9091a756a"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:07.655337+08:00",
+          "result": "ACE590B7-4513-4857-9FE9-6556C5D9FE12",
+          "ok": true,
+          "seconds": 0.001
+        },
+        {
+          "type": "event",
+          "command": "searchCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 228,
+            "sha256": "73d9abf9d39cfd0977c714a5d99268f3e64567b215193782399080e9091a756a"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:07.657030+08:00",
+          "result": "ACE590B7-4513-4857-9FE9-6556C5D9FE12",
+          "ok": true,
+          "seconds": 0.001
+        },
+        {
+          "type": "event",
+          "command": "searchCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 156,
+            "sha256": "65c4c24b3f22819782ed71f33ce200fadf79016f4d4eabb6a6fd3304ebbb87c8"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:07.658425+08:00",
+          "result": {
+            "class": "Record",
+            "specifier_hex": "646c6532000000006f626a2000000090000000040000000066726f6d6f626a2000000048000000040000000066726f6d6e756c6c0000000077616e74747970650000000444546b62666f726d656e756d000000044944202073656c64636f6d7000000008000000000000000977616e74747970650000000444547072666f726d656e756d000000044944202073656c64636f6d7000000008000000007ffffffd"
+          },
+          "ok": true,
+          "seconds": 0.001
+        },
+        {
+          "type": "event",
+          "command": "searchCmd",
+          "class": "DTpa",
+          "id": "cd15",
+          "direct": "absentcompatneedle919cc275",
+          "parameters": {
+            "DTin": {
+              "class": "Record",
+              "specifier_hex": "646c6532000000006f626a2000000090000000040000000066726f6d6f626a2000000048000000040000000066726f6d6e756c6c0000000077616e74747970650000000444546b62666f726d656e756d000000044944202073656c64636f6d7000000008000000000000000977616e74747970650000000444547072666f726d656e756d000000044944202073656c64636f6d7000000008000000007ffffffd"
+            },
+            "DTqx": false
+          },
+          "started": "2026-11-01T11:39:07.659582+08:00",
+          "result": [],
+          "ok": true,
+          "seconds": 0.001
+        },
+        {
+          "type": "event",
+          "command": "searchCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 156,
+            "sha256": "65c4c24b3f22819782ed71f33ce200fadf79016f4d4eabb6a6fd3304ebbb87c8"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:07.660831+08:00",
+          "result": {
+            "class": "Record",
+            "specifier_hex": "646c6532000000006f626a2000000090000000040000000066726f6d6f626a2000000048000000040000000066726f6d6e756c6c0000000077616e74747970650000000444546b62666f726d656e756d000000044944202073656c64636f6d7000000008000000000000000977616e74747970650000000444547072666f726d656e756d000000044944202073656c64636f6d7000000008000000007ffffffd"
+          },
+          "ok": true,
+          "seconds": 0.001
+        },
+        {
+          "type": "event",
+          "command": "searchCmd",
+          "class": "DTpa",
+          "id": "cd15",
+          "direct": "compatneedle919cc275",
+          "parameters": {
+            "DTin": {
+              "class": "Record",
+              "specifier_hex": "646c6532000000006f626a2000000090000000040000000066726f6d6f626a2000000048000000040000000066726f6d6e756c6c0000000077616e74747970650000000444546b62666f726d656e756d000000044944202073656c64636f6d7000000008000000000000000977616e74747970650000000444547072666f726d656e756d000000044944202073656c64636f6d7000000008000000007ffffffd"
+            },
+            "DTcp": "EnumValue(code='noca')",
+            "DTqx": false
+          },
+          "started": "2026-11-01T11:39:07.662165+08:00",
+          "result": [
+            {
+              "class": "Record",
+              "specifier_hex": "646c6532000000006f626a2000000090000000040000000066726f6d6f626a2000000048000000040000000066726f6d6e756c6c0000000077616e74747970650000000444546b62666f726d656e756d000000044944202073656c64636f6d7000000008000000000000000977616e7474797065000000044454636e666f726d656e756d000000044944202073656c64636f6d70000000080000000000000042"
+            },
+            {
+              "class": "Record",
+              "specifier_hex": "646c6532000000006f626a2000000090000000040000000066726f6d6f626a2000000048000000040000000066726f6d6e756c6c0000000077616e74747970650000000444546b62666f726d656e756d000000044944202073656c64636f6d7000000008000000000000000977616e7474797065000000044454636e666f726d656e756d000000044944202073656c64636f6d7000000008000000000000003b"
+            }
+          ],
+          "ok": true,
+          "seconds": 0.001
+        },
+        {
+          "type": "event",
+          "command": "searchCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 228,
+            "sha256": "0f6c2505222633ef9500349681924da27e994f304f08db34bb5793d4a3abc5e6"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:07.664019+08:00",
+          "result": {
+            "class": "Database",
+            "specifier_hex": "646c6532000000006f626a2000000048000000040000000066726f6d6e756c6c0000000077616e74747970650000000444546b62666f726d656e756d000000044944202073656c64636f6d70000000080000000000000009"
+          },
+          "ok": true,
+          "seconds": 0.001
+        },
+        {
+          "type": "event",
+          "command": "searchCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 156,
+            "sha256": "f4ce6d9ddef3c4ad5fb4a2de667c9a1cb09ad2a1dd256b928836248c0e7708aa"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:07.665350+08:00",
+          "result": "65CDFB47-407D-4D2F-90CA-EF033F1E01FC",
+          "ok": true,
+          "seconds": 0.001
+        },
+        {
+          "type": "event",
+          "command": "searchCmd",
+          "class": "core",
+          "id": "getd",
+          "direct": {
+            "descriptor_type": "obj ",
+            "bytes": 156,
+            "sha256": "f4ce6d9ddef3c4ad5fb4a2de667c9a1cb09ad2a1dd256b928836248c0e7708aa"
+          },
+          "parameters": {},
+          "started": "2026-11-01T11:39:07.666430+08:00",
+          "result": "65CDFB47-407D-4D2F-90CA-EF033F1E01FC",
+          "ok": true,
+          "seconds": 0.001
+        }
+      ],
+      "assertions": [
+        {
+          "assertion": "Recursive scoped search finds exactly both isolated hits",
+          "actual": [
+            "ACE590B7-4513-4857-9FE9-6556C5D9FE12",
+            "D6BE524E-C5E5-4AF8-9E71-B6FDEA236CE2"
+          ],
+          "expected": null,
+          "ok": true
+        },
+        {
+          "assertion": "exclude_subgroups excludes the nested hit",
+          "actual": [
+            "ACE590B7-4513-4857-9FE9-6556C5D9FE12"
+          ],
+          "expected": [
+            "ACE590B7-4513-4857-9FE9-6556C5D9FE12"
+          ],
+          "ok": true
+        },
+        {
+          "assertion": "Negative scoped search returns no matches",
+          "actual": [],
+          "expected": [],
+          "ok": true
+        },
+        {
+          "assertion": "Database search scope resolves to its own root",
+          "actual": "65CDFB47-407D-4D2F-90CA-EF033F1E01FC",
+          "expected": "65CDFB47-407D-4D2F-90CA-EF033F1E01FC",
+          "ok": true
+        }
+      ]
+    }
+  ],
+  "complete": true,
+  "helper_cleanup": {
+    "cleaned_at": "2026-11-01T11:42:46.674523+08:00",
+    "bundle_ids_checked": [
+      "validation-helper",
+      "legacy-validation-helper"
+    ],
+    "bundle_ids_reset": [
+      "validation-helper"
+    ],
+    "identity_outcomes": {
+      "validation-helper": "revoked",
+      "legacy-validation-helper": "unregistered_no_app_artifact"
+    },
+    "reset_exit_codes": [
+      0,
+      64
+    ],
+    "reset_results": [
+      {
+        "bundle_id": "validation-helper",
+        "exit_code": 0,
+        "stdout": "Successfully reset AppleEvents approval status for validation-helper",
+        "stderr": ""
+      },
+      {
+        "bundle_id": "legacy-validation-helper",
+        "exit_code": 64,
+        "stdout": "",
+        "stderr": "tccutil: No such bundle identifier \"legacy-validation-helper\": The operation couldn’t be completed. (OSStatus error -10814.)"
+      }
+    ],
+    "apps_removed": [
+      "build/validation-helper.app"
+    ],
+    "apps_remaining": [],
+    "errors": []
+  },
+  "provenance": {
+    "raw_results_path": "build/command-validation-historical-dt3-core/results.json",
+    "raw_results_sha256": "1f208ca872fc90ef76e49fcc3852811bcc3249d431352ee39736cc9628e56512",
+    "journal_path": "build/command-validation-historical-dt3-core/events.jsonl",
+    "journal_sha256": "e6b1e718026c80811ac7f8363136aaac0ccd9ed5028641c6c4c4078174044316"
+  }
+}

@@ -1,0 +1,54 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pydt4"
+version = "0.2.0"
+description = "Python SDK and MCP server for DEVONthink 3 and 4 on macOS, using native Apple Events"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [{ name = "astrosheep" }]
+keywords = [
+    "devonthink",
+    "devonthink4",
+    "devonthink3",
+    "mcp",
+    "model-context-protocol",
+    "macos",
+    "appleevents",
+    "automation",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Operating System :: MacOS",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: 3.15",
+    "Topic :: Desktop Environment",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Typing :: Typed",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/astrosheep-zero/pydt4"
+Documentation = "https://github.com/astrosheep-zero/pydt4/tree/main/docs"
+Repository = "https://github.com/astrosheep-zero/pydt4.git"
+Issues = "https://github.com/astrosheep-zero/pydt4/issues"
+
+[project.scripts]
+pydt4-mcp = "pydt4.mcp:main"
+
+[tool.setuptools.packages.find]
+include = ["pydt4*"]
+
+[tool.setuptools.package-data]
+pydt4 = ["py.typed"]

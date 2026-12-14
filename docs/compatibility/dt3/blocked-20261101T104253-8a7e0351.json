@@ -1,0 +1,91 @@
+{
+  "metadata": {
+    "schema": 1,
+    "run_id": "blocked-dt3-core",
+    "started": "2026-11-01T10:42:53.188883+08:00",
+    "database_path": "build/command-validation-blocked-dt3-core/Isolated-blocked-dt3-core.dtBase2",
+    "timeout_seconds": 15,
+    "transport": "native AEBridge, entitled validation-helper helper",
+    "source_commit": "b462aa34167148e42b3291d7355444c7543d6429",
+    "suite_sha256": "eb8f05f5adf771e2cb3ab4a312d44deef6179119be5f76278e8bfbeaa3a7da03",
+    "helper_executable": "build/validation-helper.app/Contents/MacOS/validation-helper",
+    "diagnostic_only": null,
+    "macos": "ProductName:\t\tmacOS\nProductVersion:\t\t27.2\nBuildVersion:\t\t26B123",
+    "target": "dt3",
+    "bundle_id": "com.devon-technologies.think3",
+    "application_path": "/Applications/DEVONthink 3.app",
+    "devonthink_version": "3.9.18",
+    "devonthink_build": "3.9.18",
+    "application_pid": 98547,
+    "dictionary_sha256": {
+      "DEVONthink 3.scriptSuite": "93e20c186c8c5f8137934ce9787f520467e86a0c58e46aa3a41bf14d8391f834",
+      "DEVONthink 3.scriptTerminology": "0808a98a625fedfb0c2efeabdc06099cb2e085f84732f402b252bde8d932d92e"
+    },
+    "suite_kind": "core",
+    "dictionary_version": "3.9.18",
+    "source_sha256": {
+      "pydt4/__init__.py": "b04c9dea2ffe43c82ca91d72133204381b721df34cb19e8a6c5d007827184f28",
+      "pydt4/_terminology_data.py": "74be9c1e398f6a877ab8a2cf0f2e66234819aa7654899a74c2d0a373cb936f7a",
+      "pydt4/aevent.py": "55592c580cbefef7f5b2ce1b5d8758c9e5da70446cd947657d9f65d3970fc6e5",
+      "pydt4/models.py": "f804051e5082498036d83b1aeb943b59f9fa90b2eed7dd69891441de07fa4c35",
+      "pydt4/objc.py": "fa700fdfe15f922ac42045ad53f24b60c3925d93b918afaca4cffbc0f17fc820",
+      "pydt4/sdef.py": "f00bf2e91befaef88d99547b5216dda99a72958fe749dbfa707ceaf8a21f1803",
+      "tests/live_compatibility.py": "40ed5feec20f90e71d6ff754e26af6960adde186a6a6536112f8b536fadad485",
+      "tests/live_commands.py": "eb8f05f5adf771e2cb3ab4a312d44deef6179119be5f76278e8bfbeaa3a7da03",
+      "tests/live_support.py": "0f2179a3b8723ccf22891479881b8c0dfc817529bea203cc33e044b3ab1a86ef"
+    },
+    "application_preflight": {
+      "status": "skipped",
+      "reason": "Process sampling requires --sample-process"
+    },
+    "fatal_error": "AppleEventTimeoutError('Apple Event (-1712): errAETimeout: The operation couldn\u2019t be completed. (OSStatus error -1712.)')",
+    "fatal_traceback": "Traceback (most recent call last):\n  File \"tests/live_commands.py\", line 281, in execute\n    self.health()\n    ~~~~~~~~~~~^^\n  File \"tests/live_commands.py\", line 194, in health\n    for database in self.app.databases:\n                    ^^^^^^^^^^^^^^^^^^\n  File \"pydt4/models.py\", line 159, in __iter__\n    count = len(self)\n  File \"pydt4/models.py\", line 157, in __len__\n    return self._bridge.count(self._item_container, None if self._filtered else self._want)\n           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"pydt4/aevent.py\", line 208, in count\n    return self.event('core','cnte',container, **params)\n           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"tests/live_commands.py\", line 104, in observed\n    value = original(event_class, event_id, direct, **kwargs)\n  File \"pydt4/aevent.py\", line 190, in event\n    reply=self.send_event(event)\n  File \"pydt4/aevent.py\", line 202, in send_event\n    raise make_apple_event_error(code,message)\npydt4.aevent.AppleEventTimeoutError: Apple Event (-1712): errAETimeout: The operation couldn\u2019t be completed. (OSStatus error -1712.)\n",
+    "cleanup": "Not sending further events to unresponsive DEVONthink; database retained and helper cleanup handled by shell."
+  },
+  "counts": {},
+  "results": [],
+  "complete": false,
+  "preflight_events": [
+    {
+      "type": "event",
+      "command": null,
+      "class": "core",
+      "id": "cnte",
+      "direct": null,
+      "parameters": {
+        "kocl": {
+          "descriptor_type": "type",
+          "bytes": 4,
+          "sha256": "3ad28f59a012d73388967bc7b789b86e130e8ee26427e69a3d958803bdcaa142"
+        }
+      },
+      "started": "2026-11-01T10:42:53.223525+08:00",
+      "phase": "send"
+    },
+    {
+      "type": "event",
+      "command": null,
+      "class": "core",
+      "id": "cnte",
+      "direct": null,
+      "parameters": {
+        "kocl": {
+          "descriptor_type": "type",
+          "bytes": 4,
+          "sha256": "3ad28f59a012d73388967bc7b789b86e130e8ee26427e69a3d958803bdcaa142"
+        }
+      },
+      "started": "2026-11-01T10:42:53.223525+08:00",
+      "ok": false,
+      "error": "AppleEventTimeoutError('Apple Event (-1712): errAETimeout: The operation couldn\u2019t be completed. (OSStatus error -1712.)')",
+      "code": -1712,
+      "seconds": 14.994,
+      "phase": "reply"
+    }
+  ],
+  "provenance": {
+    "raw_results_sha256": "9c03fce12270d1b043b35972928f7412058a631ec0916d0bd3d0de6ff35278d1",
+    "journal_sha256": "6407a1d7dcdf3801540158035768ed13d6578079c87e88b088896a28099920cc",
+    "raw_run_directory": "build/command-validation-blocked-dt3-core"
+  }
+}

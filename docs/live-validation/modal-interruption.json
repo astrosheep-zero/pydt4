@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "kind": "interrupted_diagnostic_attempt_not_coverage",
+  "started": "2026-10-31T19:00:33.229950+08:00",
+  "run_id": "interrupted-dt3-diagnostic",
+  "complete": false,
+  "native_command": {
+    "type": "event",
+    "command": "createDatabaseCmd",
+    "class": "DTpa",
+    "id": "cd20",
+    "direct": "build/command-validation-interrupted-dt3-diagnostic/Isolated-interrupted-dt3-diagnostic.dtBase2",
+    "parameters": {},
+    "started": "2026-10-31T19:00:33.315892+08:00",
+    "result": "EnumValue(code='msng')",
+    "ok": true,
+    "seconds": 0.0
+  },
+  "database_created": false,
+  "raw_results_path": "build/command-validation-interrupted-dt3-diagnostic/results.json",
+  "raw_results_sha256": "bf7931df905cb361ade5a588c5bde045ff0102505076e7626fa55a13fc6d49be",
+  "sample_path": "build/devonthink-readonly-sample.txt",
+  "sample_sha256": "77b4494f57bdc2cd7a9782a7dee8d87c5c1c5091192f65cf5ab383886921eceb",
+  "sample_excerpt": [
+    "Date/Time:       2026-10-31 7:01:11.530 PM +0800",
+    "814 Thread_17402461   DispatchQueue_1: com.apple.main-thread  (serial)",
+    "+               814 -[QLPreviewPanel sendEvent:]  (in QuickLookUI) + 64  [0x1b2ef1a64]",
+    "+                 814 -[QLPreviewPanelController handleEvent:]  (in QuickLookUI) + 88  [0x1b2f0501c]",
+    "+                   814 -[QLPreviewPanelController _userActionForEvent:]  (in QuickLookUI) + 328  [0x1b2f044d4]",
+    "+                           814 -[NSAlert runModal]  (in AppKit) + 196  [0x1a726477c]",
+    "+                                   814 -[NSApplication runModalForWindow:]  (in AppKit) + 276  [0x1a71f8da4]"
+  ],
+  "interpretation": "Application property reads still worked but mutations returned missing while an unidentified modal was active. The initial diagnostic harness then dereferenced that missing result; that harness error is not counted as a command defect. No database bundle was created. The test harness did not dismiss the modal or restart DEVONthink. Later the modal was no longer present; final complete live run historical-dt3-main-matrix succeeded. The final runner now preflights this modal state and refuses unsafe continuation."
+}
